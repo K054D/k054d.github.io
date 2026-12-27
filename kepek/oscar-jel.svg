@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>Oscar</title>
+  <defs>
+    <path id="wing" d="M-24 -30 C-80 -70 -150 -112 -184 -86 C-208 -60 -208 60 -184 86 C-150 112 -80 70 -24 30 Z"/>
+    <path id="crown" d="M-104 62 V-14 C-104 -136 104 -136 104 -14 V62 Z"/>
+    <path id="brim" d="M-164 34 C-146 60 -100 66 0 66 C100 66 146 60 164 34"/>
+    <linearGradient id="gold" gradientUnits="userSpaceOnUse" x1="0" y1="270" x2="0" y2="850">
+      <stop offset="0" stop-color="#FFD26E"/>
+      <stop offset="1" stop-color="#E59C2B"/>
+    </linearGradient>
+    <mask id="tie-gap" maskUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024">
+      <rect width="1024" height="1024" fill="#FFFFFF"/>
+      <g transform="translate(496 830) rotate(-8) scale(0.9)" fill="#000000" stroke="#000000" stroke-width="56" stroke-linejoin="round">
+        <use xlink:href="#wing"/>
+        <use xlink:href="#wing" transform="scale(-1 1)"/>
+        <rect x="-46" y="-50" width="92" height="100" rx="32" stroke-width="40"/>
+      </g>
+    </mask>
+    <mask id="knot-gap" maskUnits="userSpaceOnUse" x="-300" y="-200" width="600" height="400">
+      <rect x="-300" y="-200" width="600" height="400" fill="#FFFFFF"/>
+      <rect x="-66" y="-70" width="132" height="140" rx="50" fill="#000000"/>
+    </mask>
+  </defs>
+  <rect id="background" width="1024" height="1024" fill="#17110F"/>
+  <circle id="frame" cx="512" cy="512" r="507" fill="none" stroke="#EDAA3A" stroke-width="30"/>
+  <g id="symbol">
+    <circle id="letter-o" cx="496" cy="560" r="222" fill="none" stroke="url(#gold)" stroke-width="128" mask="url(#tie-gap)"/>
+    <circle id="face-fill" cx="496" cy="560" r="144" fill="#FFF3D6"/>
+    <g id="face" fill="none" stroke="#17110F" stroke-width="30" stroke-linecap="round">
+      <ellipse id="eye-open" cx="436" cy="534" rx="30" ry="38" fill="#17110F" stroke="none"/>
+      <path id="eye-wink" d="M522 546 Q554 504 586 546"/>
+      <path id="smile" d="M444 612 Q500 668 552 608"/>
+    </g>
+    <g id="hat" transform="translate(600 174) rotate(16)" stroke-linecap="round">
+      <g id="hat-outline" stroke="#EDAA3A">
+        <use xlink:href="#crown" fill="#EDAA3A" stroke-width="24"/>
+        <use xlink:href="#brim" fill="none" stroke-width="62"/>
+      </g>
+      <use xlink:href="#crown" fill="#17110F"/>
+      <rect id="hat-band" x="-104" y="-8" width="208" height="56" fill="#D4232D"/>
+      <use xlink:href="#brim" fill="none" stroke="#17110F" stroke-width="38"/>
+    </g>
+    <g id="bow-tie" transform="translate(496 830) rotate(-8) scale(0.9)">
+      <g id="bow-tie-wings" fill="#D4232D" mask="url(#knot-gap)">
+        <use xlink:href="#wing"/>
+        <use xlink:href="#wing" transform="scale(-1 1)"/>
+      </g>
+      <rect id="knot" x="-48" y="-52" width="96" height="104" rx="34" fill="#FFF3D6"/>
+    </g>
+  </g>
+</svg>
